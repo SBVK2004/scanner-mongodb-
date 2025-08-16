@@ -1,0 +1,7 @@
+# Python
+# Folders for temporary files created by Python
+__pycache__/
+*.pyc
+
+# Ignore environment variables and local configuration files
+.env
